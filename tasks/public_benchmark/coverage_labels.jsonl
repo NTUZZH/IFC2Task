@@ -1,0 +1,108 @@
+{"task_id": "WAL-UPD-DIR-R-001", "operation": "update", "class": "IfcWall", "category": "direct", "scene": "R", "reasons": ["C", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-UPD-SPA-R-001", "operation": "update", "class": "IfcWall", "category": "spatial", "scene": "R", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-DEL-DIR-R-001", "operation": "delete", "class": "IfcWall", "category": "direct", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WAL-DEL-SPA-R-001", "operation": "delete", "class": "IfcWall", "category": "spatial", "scene": "R", "reasons": ["V"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "DOR-CRE-DIR-R-001", "operation": "create", "class": "IfcDoor", "category": "direct", "scene": "R", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WIN-UPD-TOP-R-001", "operation": "update", "class": "IfcWindow", "category": "topological", "scene": "R", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "DOR-DEL-SPA-R-001", "operation": "delete", "class": "IfcDoor", "category": "spatial", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "DOR-DEL-TOP-R-001", "operation": "delete", "class": "IfcDoor", "category": "topological", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-UPD-DIR-R-001", "operation": "update", "class": "IfcSlab", "category": "direct", "scene": "R", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "SLB-UPD-TOP-R-001", "operation": "update", "class": "IfcSlab", "category": "topological", "scene": "R", "reasons": ["C", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "ROM-CRE-DIR-R-001", "operation": "create", "class": "IfcSpace", "category": "direct", "scene": "R", "reasons": [], "flags": [], "coverage": "covered"}
+{"task_id": "ROM-CRE-SPA-R-001", "operation": "create", "class": "IfcSpace", "category": "spatial", "scene": "R", "reasons": ["V", "D"], "flags": [], "coverage": "not covered"}
+{"task_id": "COL-CRE-SPA-R-001", "operation": "create", "class": "IfcColumn", "category": "spatial", "scene": "R", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "COL-UPD-DIR-R-001", "operation": "update", "class": "IfcColumn", "category": "direct", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "COL-UPD-SPA-R-001", "operation": "update", "class": "IfcColumn", "category": "spatial", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "COL-DEL-SPA-R-001", "operation": "delete", "class": "IfcColumn", "category": "spatial", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WAL-CRE-TOP-R-002", "operation": "create", "class": "IfcWall", "category": "topological", "scene": "R", "reasons": ["D"], "flags": ["M"], "coverage": "not covered"}
+{"task_id": "WAL-DEL-TOP-R-002", "operation": "delete", "class": "IfcWall", "category": "topological", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WIN-CRE-DIR-R-001", "operation": "create", "class": "IfcWindow", "category": "direct", "scene": "R", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WIN-CRE-SPA-R-001", "operation": "create", "class": "IfcWindow", "category": "spatial", "scene": "R", "reasons": ["V", "D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WIN-UPD-DIR-R-002", "operation": "update", "class": "IfcWindow", "category": "direct", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WIN-DEL-SPA-R-001", "operation": "delete", "class": "IfcWindow", "category": "spatial", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WIN-DEL-TOP-R-001", "operation": "delete", "class": "IfcWindow", "category": "topological", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-DEL-SPA-R-002", "operation": "delete", "class": "IfcSlab", "category": "spatial", "scene": "R", "reasons": ["V"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "ROM-CRE-SPA-R-002", "operation": "create", "class": "IfcSpace", "category": "spatial", "scene": "R", "reasons": ["V", "D"], "flags": [], "coverage": "not covered"}
+{"task_id": "ROM-CRE-TOP-R-002", "operation": "create", "class": "IfcSpace", "category": "topological", "scene": "R", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WAL-CRE-DIR-R-003", "operation": "create", "class": "IfcWall", "category": "direct", "scene": "R", "reasons": [], "flags": [], "coverage": "covered"}
+{"task_id": "WAL-DEL-SPA-R-003", "operation": "delete", "class": "IfcWall", "category": "spatial", "scene": "R", "reasons": ["V"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "DOR-CRE-SPA-R-002", "operation": "create", "class": "IfcDoor", "category": "spatial", "scene": "R", "reasons": ["V", "D", "R"], "flags": [], "coverage": "not covered"}
+{"task_id": "WIN-UPD-SPA-R-003", "operation": "update", "class": "IfcWindow", "category": "spatial", "scene": "R", "reasons": ["V", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WIN-DEL-TOP-R-002", "operation": "delete", "class": "IfcWindow", "category": "topological", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-DEL-TOP-R-003", "operation": "delete", "class": "IfcSlab", "category": "topological", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "COL-CRE-DIR-R-002", "operation": "create", "class": "IfcColumn", "category": "direct", "scene": "R", "reasons": [], "flags": [], "coverage": "covered"}
+{"task_id": "COL-UPD-DIR-R-002", "operation": "update", "class": "IfcColumn", "category": "direct", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "ROM-CRE-DIR-R-003", "operation": "create", "class": "IfcSpace", "category": "direct", "scene": "R", "reasons": [], "flags": [], "coverage": "covered"}
+{"task_id": "ROM-UPD-SPA-R-003", "operation": "update", "class": "IfcSpace", "category": "spatial", "scene": "R", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "ROM-UPD-TOP-R-003", "operation": "update", "class": "IfcSpace", "category": "topological", "scene": "R", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-UPD-SPA-R-004", "operation": "update", "class": "IfcWall", "category": "spatial", "scene": "R", "reasons": ["F", "R"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-DEL-DIR-R-004", "operation": "delete", "class": "IfcWall", "category": "direct", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WAL-DEL-SPA-R-004", "operation": "delete", "class": "IfcWall", "category": "spatial", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "DOR-CRE-SPA-R-003", "operation": "create", "class": "IfcDoor", "category": "spatial", "scene": "R", "reasons": ["V", "D"], "flags": [], "coverage": "not covered"}
+{"task_id": "DOR-CRE-TOP-R-003", "operation": "create", "class": "IfcDoor", "category": "topological", "scene": "R", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "DOR-DEL-DIR-R-002", "operation": "delete", "class": "IfcDoor", "category": "direct", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-CRE-SPA-R-004", "operation": "create", "class": "IfcSlab", "category": "spatial", "scene": "R", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "SLB-UPD-TOP-R-004", "operation": "update", "class": "IfcSlab", "category": "topological", "scene": "R", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "SLB-DEL-DIR-R-004", "operation": "delete", "class": "IfcSlab", "category": "direct", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-DEL-SPA-R-004", "operation": "delete", "class": "IfcSlab", "category": "spatial", "scene": "R", "reasons": ["V"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "ROM-CRE-DIR-R-004", "operation": "create", "class": "IfcSpace", "category": "direct", "scene": "R", "reasons": [], "flags": ["M"], "coverage": "covered"}
+{"task_id": "ROM-DEL-TOP-R-004", "operation": "delete", "class": "IfcSpace", "category": "topological", "scene": "R", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WAL-CRE-SPA-A-001", "operation": "create", "class": "IfcWall", "category": "spatial", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WAL-CRE-TOP-A-001", "operation": "create", "class": "IfcWall", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WAL-DEL-DIR-A-001", "operation": "delete", "class": "IfcWall", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "DOR-DEL-TOP-A-001", "operation": "delete", "class": "IfcDoor", "category": "topological", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-CRE-DIR-A-001", "operation": "create", "class": "IfcSlab", "category": "direct", "scene": "A", "reasons": [], "flags": [], "coverage": "covered"}
+{"task_id": "SLB-CRE-SPA-A-001", "operation": "create", "class": "IfcSlab", "category": "spatial", "scene": "A", "reasons": ["D", "R"], "flags": [], "coverage": "not covered"}
+{"task_id": "SLB-CRE-TOP-A-001", "operation": "create", "class": "IfcSlab", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "SLB-UPD-TOP-A-001", "operation": "update", "class": "IfcSlab", "category": "topological", "scene": "A", "reasons": ["C", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "SLB-DEL-SPA-A-001", "operation": "delete", "class": "IfcSlab", "category": "spatial", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "ROM-CRE-TOP-A-001", "operation": "create", "class": "IfcSpace", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "ROM-UPD-DIR-A-001", "operation": "update", "class": "IfcSpace", "category": "direct", "scene": "A", "reasons": ["C"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "ROM-UPD-TOP-A-001", "operation": "update", "class": "IfcSpace", "category": "topological", "scene": "A", "reasons": ["C", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "ROM-DEL-DIR-A-001", "operation": "delete", "class": "IfcSpace", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "COL-UPD-SPA-A-001", "operation": "update", "class": "IfcColumn", "category": "spatial", "scene": "A", "reasons": ["V", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "COL-UPD-TOP-A-001", "operation": "update", "class": "IfcColumn", "category": "topological", "scene": "A", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "COL-DEL-DIR-A-001", "operation": "delete", "class": "IfcColumn", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "COL-DEL-TOP-A-001", "operation": "delete", "class": "IfcColumn", "category": "topological", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WAL-CRE-TOP-A-002", "operation": "create", "class": "IfcWall", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WAL-DEL-DIR-A-002", "operation": "delete", "class": "IfcWall", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WIN-CRE-SPA-A-001", "operation": "create", "class": "IfcWindow", "category": "spatial", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WIN-CRE-TOP-A-001", "operation": "create", "class": "IfcWindow", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WIN-UPD-SPA-A-002", "operation": "update", "class": "IfcWindow", "category": "spatial", "scene": "A", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WIN-UPD-TOP-A-002", "operation": "update", "class": "IfcWindow", "category": "topological", "scene": "A", "reasons": [], "flags": ["M", "A"], "coverage": "covered"}
+{"task_id": "WIN-DEL-TOP-A-001", "operation": "delete", "class": "IfcWindow", "category": "topological", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-CRE-DIR-A-002", "operation": "create", "class": "IfcSlab", "category": "direct", "scene": "A", "reasons": [], "flags": ["M"], "coverage": "covered"}
+{"task_id": "SLB-CRE-TOP-A-002", "operation": "create", "class": "IfcSlab", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "SLB-UPD-DIR-A-002", "operation": "update", "class": "IfcSlab", "category": "direct", "scene": "A", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "SLB-DEL-SPA-A-002", "operation": "delete", "class": "IfcSlab", "category": "spatial", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-DEL-TOP-A-002", "operation": "delete", "class": "IfcSlab", "category": "topological", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "ROM-UPD-TOP-A-002", "operation": "update", "class": "IfcSpace", "category": "topological", "scene": "A", "reasons": ["C", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-CRE-DIR-A-003", "operation": "create", "class": "IfcWall", "category": "direct", "scene": "A", "reasons": [], "flags": [], "coverage": "covered"}
+{"task_id": "WAL-UPD-DIR-A-003", "operation": "update", "class": "IfcWall", "category": "direct", "scene": "A", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-UPD-SPA-A-003", "operation": "update", "class": "IfcWall", "category": "spatial", "scene": "A", "reasons": ["V", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-DEL-TOP-A-003", "operation": "delete", "class": "IfcWall", "category": "topological", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WIN-UPD-SPA-A-003", "operation": "update", "class": "IfcWindow", "category": "spatial", "scene": "A", "reasons": ["V", "F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WIN-DEL-DIR-A-002", "operation": "delete", "class": "IfcWindow", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-CRE-DIR-A-003", "operation": "create", "class": "IfcSlab", "category": "direct", "scene": "A", "reasons": [], "flags": [], "coverage": "covered"}
+{"task_id": "SLB-CRE-SPA-A-003", "operation": "create", "class": "IfcSlab", "category": "spatial", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "SLB-UPD-DIR-A-003", "operation": "update", "class": "IfcSlab", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-UPD-SPA-A-003", "operation": "update", "class": "IfcSlab", "category": "spatial", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "COL-CRE-DIR-A-002", "operation": "create", "class": "IfcColumn", "category": "direct", "scene": "A", "reasons": [], "flags": [], "coverage": "covered"}
+{"task_id": "COL-CRE-TOP-A-002", "operation": "create", "class": "IfcColumn", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "COL-UPD-SPA-A-002", "operation": "update", "class": "IfcColumn", "category": "spatial", "scene": "A", "reasons": ["R"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "COL-DEL-DIR-A-002", "operation": "delete", "class": "IfcColumn", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "COL-DEL-TOP-A-002", "operation": "delete", "class": "IfcColumn", "category": "topological", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "ROM-DEL-SPA-A-003", "operation": "delete", "class": "IfcSpace", "category": "spatial", "scene": "A", "reasons": ["V"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-CRE-TOP-A-004", "operation": "create", "class": "IfcWall", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "WAL-UPD-DIR-A-004", "operation": "update", "class": "IfcWall", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "WAL-UPD-TOP-A-004", "operation": "update", "class": "IfcWall", "category": "topological", "scene": "A", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "WAL-DEL-DIR-A-004", "operation": "delete", "class": "IfcWall", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "DOR-UPD-DIR-A-001", "operation": "update", "class": "IfcDoor", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "DOR-UPD-TOP-A-001", "operation": "update", "class": "IfcDoor", "category": "topological", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "DOR-DEL-DIR-A-002", "operation": "delete", "class": "IfcDoor", "category": "direct", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "DOR-DEL-SPA-A-002", "operation": "delete", "class": "IfcDoor", "category": "spatial", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "SLB-UPD-DIR-A-004", "operation": "update", "class": "IfcSlab", "category": "direct", "scene": "A", "reasons": ["F"], "flags": ["A"], "coverage": "not covered"}
+{"task_id": "ROM-CRE-SPA-A-004", "operation": "create", "class": "IfcSpace", "category": "spatial", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "ROM-CRE-TOP-A-004", "operation": "create", "class": "IfcSpace", "category": "topological", "scene": "A", "reasons": ["D"], "flags": [], "coverage": "not covered"}
+{"task_id": "ROM-UPD-SPA-A-004", "operation": "update", "class": "IfcSpace", "category": "spatial", "scene": "A", "reasons": [], "flags": ["A"], "coverage": "covered"}
+{"task_id": "ROM-UPD-TOP-A-004", "operation": "update", "class": "IfcSpace", "category": "topological", "scene": "A", "reasons": ["V"], "flags": ["A"], "coverage": "not covered"}
